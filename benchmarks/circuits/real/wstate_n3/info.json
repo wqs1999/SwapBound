@@ -1,0 +1,38 @@
+{
+  "name": "wstate_n3",
+  "num_qubits": 3,
+  "cx_gates": 9,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 2,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        96,
+        95,
+        105
+      ],
+      "final_layout": [
+        106,
+        105,
+        95
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 2,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        111,
+        122,
+        104
+      ],
+      "final_layout": [
+        104,
+        111,
+        122
+      ]
+    }
+  }
+}

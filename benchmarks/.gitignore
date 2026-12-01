@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+_generated/
+# Expanded QV1000 is too large for an ordinary GitHub file.
+circuits/large/QV_n1000/circuit.qasm

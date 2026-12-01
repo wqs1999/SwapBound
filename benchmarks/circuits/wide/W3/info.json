@@ -1,0 +1,69 @@
+{
+  "name": "W3",
+  "num_qubits": 24,
+  "cx_gates": 35,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 2,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        20,
+        43,
+        41,
+        40,
+        72,
+        62,
+        50,
+        80,
+        61,
+        12,
+        63,
+        21,
+        32,
+        42,
+        60,
+        52,
+        10,
+        30,
+        82,
+        44,
+        31,
+        11,
+        70,
+        51
+      ],
+      "final_layout": [
+        20,
+        43,
+        31,
+        40,
+        62,
+        72,
+        50,
+        80,
+        61,
+        12,
+        63,
+        21,
+        32,
+        42,
+        60,
+        52,
+        10,
+        30,
+        82,
+        44,
+        41,
+        11,
+        70,
+        51
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json"
+    }
+  },
+  "sort_interaction_endpoints": true
+}

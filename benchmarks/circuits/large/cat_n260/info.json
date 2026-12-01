@@ -1,0 +1,14 @@
+{
+  "name": "cat_n260",
+  "num_qubits": 260,
+  "cx_gates": 259,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_16x17.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d11.json"
+    }
+  }
+}

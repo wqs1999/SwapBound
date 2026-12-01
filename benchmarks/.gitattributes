@@ -1,0 +1,2 @@
+# Preserve the original QASM bytes, including line endings.
+* -text

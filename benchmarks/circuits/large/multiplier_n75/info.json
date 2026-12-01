@@ -1,0 +1,14 @@
+{
+  "name": "multiplier_n75",
+  "num_qubits": 75,
+  "cx_gates": 7350,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

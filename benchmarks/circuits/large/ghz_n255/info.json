@@ -1,0 +1,14 @@
+{
+  "name": "ghz_n255",
+  "num_qubits": 255,
+  "cx_gates": 254,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_15x17.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d11.json"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "swap_test_n83",
+  "num_qubits": 83,
+  "cx_gates": 328,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

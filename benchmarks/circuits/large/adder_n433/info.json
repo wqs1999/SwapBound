@@ -1,0 +1,14 @@
+{
+  "name": "adder_n433",
+  "num_qubits": 433,
+  "cx_gates": 3120,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_20x22.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d15.json"
+    }
+  }
+}

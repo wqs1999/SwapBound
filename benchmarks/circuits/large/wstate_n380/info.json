@@ -1,0 +1,14 @@
+{
+  "name": "wstate_n380",
+  "num_qubits": 380,
+  "cx_gates": 758,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_19x20.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d13.json"
+    }
+  }
+}

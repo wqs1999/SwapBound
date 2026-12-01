@@ -1,0 +1,14 @@
+{
+  "name": "knn_n341",
+  "num_qubits": 341,
+  "cx_gates": 1360,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_18x19.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d13.json"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "vbe_adder_3",
+  "num_qubits": 10,
+  "cx_gates": 50,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 10,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        84,
+        66,
+        85,
+        73,
+        89,
+        87,
+        88,
+        107,
+        93,
+        106
+      ],
+      "final_layout": [
+        84,
+        66,
+        73,
+        85,
+        89,
+        88,
+        87,
+        107,
+        93,
+        106
+      ]
+    },
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 7,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        112,
+        100,
+        111,
+        110,
+        90,
+        81,
+        91,
+        101,
+        92,
+        102
+      ],
+      "final_layout": [
+        112,
+        101,
+        111,
+        110,
+        90,
+        100,
+        91,
+        81,
+        102,
+        92
+      ]
+    }
+  },
+  "sort_interaction_endpoints": true
+}

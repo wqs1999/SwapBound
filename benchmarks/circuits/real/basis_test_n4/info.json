@@ -1,0 +1,42 @@
+{
+  "name": "basis_test_n4",
+  "num_qubits": 4,
+  "cx_gates": 46,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 0,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        116,
+        117,
+        118,
+        119
+      ],
+      "final_layout": [
+        116,
+        117,
+        118,
+        119
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 0,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        126,
+        125,
+        124,
+        123
+      ],
+      "final_layout": [
+        126,
+        125,
+        124,
+        123
+      ]
+    }
+  }
+}

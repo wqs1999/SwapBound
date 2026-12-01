@@ -1,0 +1,38 @@
+{
+  "name": "fredkin_n3",
+  "num_qubits": 3,
+  "cx_gates": 8,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 2,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        12,
+        22,
+        21
+      ],
+      "final_layout": [
+        22,
+        12,
+        11
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 2,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        22,
+        21,
+        20
+      ],
+      "final_layout": [
+        20,
+        22,
+        21
+      ]
+    }
+  }
+}

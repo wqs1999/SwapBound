@@ -1,0 +1,47 @@
+{
+  "name": "4mod5-v1_22",
+  "num_qubits": 5,
+  "cx_gates": 11,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 3,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        98,
+        109,
+        97,
+        96,
+        95
+      ],
+      "final_layout": [
+        98,
+        109,
+        95,
+        96,
+        97
+      ]
+    },
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 3,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        22,
+        43,
+        32,
+        33,
+        23
+      ],
+      "final_layout": [
+        22,
+        43,
+        23,
+        33,
+        32
+      ]
+    }
+  },
+  "sort_interaction_endpoints": true
+}

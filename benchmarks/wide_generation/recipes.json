@@ -1,0 +1,96 @@
+[
+  {
+    "circuit": "W1",
+    "generator": "dual_witness_sparse",
+    "n": 20,
+    "seed": 260912416,
+    "glinks": 0,
+    "topologies": [
+      "grid120.json",
+      "heavy_hex127.json"
+    ]
+  },
+  {
+    "circuit": "W2",
+    "generator": "wide_sparse_candidates",
+    "n": 20,
+    "seed": 260910387,
+    "reference_swaps": 1,
+    "topologies": [
+      "grid120.json"
+    ]
+  },
+  {
+    "circuit": "W3",
+    "generator": "wide_sparse_candidates",
+    "n": 24,
+    "seed": 260918302,
+    "reference_swaps": 2,
+    "topologies": [
+      "grid120.json"
+    ]
+  },
+  {
+    "circuit": "W4",
+    "generator": "dual_witness_sparse",
+    "n": 34,
+    "seed": 270912435,
+    "glinks": 1,
+    "topologies": [
+      "grid120.json",
+      "heavy_hex127.json"
+    ]
+  },
+  {
+    "circuit": "W5",
+    "generator": "wide_sparse_candidates",
+    "n": 40,
+    "seed": 261119845,
+    "reference_swaps": 3,
+    "topologies": [
+      "grid120.json"
+    ]
+  },
+  {
+    "circuit": "W6",
+    "generator": "dual_witness_sparse",
+    "n": 48,
+    "seed": 280912454,
+    "glinks": 2,
+    "topologies": [
+      "grid120.json",
+      "heavy_hex127.json"
+    ]
+  },
+  {
+    "circuit": "W7",
+    "generator": "dual_witness_sparse",
+    "n": 62,
+    "seed": 290912473,
+    "glinks": 3,
+    "topologies": [
+      "grid120.json",
+      "heavy_hex127.json"
+    ]
+  },
+  {
+    "circuit": "W8",
+    "generator": "wide_sparse_candidates",
+    "n": 72,
+    "seed": 261076682,
+    "reference_swaps": 2,
+    "topologies": [
+      "heavy_hex127.json"
+    ]
+  },
+  {
+    "circuit": "W9",
+    "generator": "wide_sparse_candidates",
+    "n": 120,
+    "seed": 261852948,
+    "reference_swaps": 1,
+    "topologies": [
+      "heavy_hex127.json"
+    ]
+  }
+]

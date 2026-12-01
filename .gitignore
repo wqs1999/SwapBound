@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+.numba_cache/
+*.egg-info/
+build/
+dist/
+_outputs/

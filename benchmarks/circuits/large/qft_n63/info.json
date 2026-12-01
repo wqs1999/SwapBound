@@ -1,0 +1,14 @@
+{
+  "name": "qft_n63",
+  "num_qubits": 63,
+  "cx_gates": 3906,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

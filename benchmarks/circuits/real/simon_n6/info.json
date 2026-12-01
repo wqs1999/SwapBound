@@ -1,0 +1,50 @@
+{
+  "name": "simon_n6",
+  "num_qubits": 6,
+  "cx_gates": 14,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 3,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        86,
+        95,
+        84,
+        85,
+        94,
+        119
+      ],
+      "final_layout": [
+        86,
+        96,
+        84,
+        85,
+        94,
+        119
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 3,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        3,
+        5,
+        15,
+        4,
+        22,
+        87
+      ],
+      "final_layout": [
+        3,
+        4,
+        15,
+        5,
+        22,
+        87
+      ]
+    }
+  }
+}

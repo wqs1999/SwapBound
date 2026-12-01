@@ -1,0 +1,14 @@
+{
+  "name": "square_root_n45",
+  "num_qubits": 45,
+  "cx_gates": 54151,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

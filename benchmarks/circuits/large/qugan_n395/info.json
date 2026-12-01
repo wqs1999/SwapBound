@@ -1,0 +1,14 @@
+{
+  "name": "qugan_n395",
+  "num_qubits": 395,
+  "cx_gates": 3144,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_19x21.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d13.json"
+    }
+  }
+}

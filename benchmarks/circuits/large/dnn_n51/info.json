@@ -1,0 +1,14 @@
+{
+  "name": "dnn_n51",
+  "num_qubits": 51,
+  "cx_gates": 392,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "swap_test_n361",
+  "num_qubits": 361,
+  "cx_gates": 1440,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_19x19.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d13.json"
+    }
+  }
+}

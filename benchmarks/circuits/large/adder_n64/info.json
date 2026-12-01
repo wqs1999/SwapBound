@@ -1,0 +1,14 @@
+{
+  "name": "adder_n64",
+  "num_qubits": 64,
+  "cx_gates": 455,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

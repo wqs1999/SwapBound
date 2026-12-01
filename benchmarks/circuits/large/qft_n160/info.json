@@ -1,0 +1,14 @@
+{
+  "name": "qft_n160",
+  "num_qubits": 160,
+  "cx_gates": 25440,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

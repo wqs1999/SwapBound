@@ -1,0 +1,14 @@
+{
+  "name": "ising_n42",
+  "num_qubits": 42,
+  "cx_gates": 82,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

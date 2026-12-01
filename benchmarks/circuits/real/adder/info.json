@@ -1,0 +1,43 @@
+{
+  "name": "adder",
+  "num_qubits": 4,
+  "cx_gates": 10,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 2,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        107,
+        108,
+        112,
+        126
+      ],
+      "final_layout": [
+        108,
+        107,
+        126,
+        112
+      ]
+    },
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 0,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        109,
+        119,
+        118,
+        108
+      ],
+      "final_layout": [
+        109,
+        119,
+        118,
+        108
+      ]
+    }
+  },
+  "sort_interaction_endpoints": true
+}

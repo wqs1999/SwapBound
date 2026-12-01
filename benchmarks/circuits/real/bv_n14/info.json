@@ -1,0 +1,82 @@
+{
+  "name": "bv_n14",
+  "num_qubits": 14,
+  "cx_gates": 13,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid120.json",
+      "optimal_swaps": 3,
+      "solution": "solution_grid.qasm",
+      "initial_layout": [
+        65,
+        74,
+        76,
+        86,
+        84,
+        85,
+        94,
+        105,
+        96,
+        95,
+        115,
+        106,
+        104,
+        75
+      ],
+      "final_layout": [
+        65,
+        74,
+        76,
+        86,
+        84,
+        75,
+        94,
+        95,
+        96,
+        85,
+        115,
+        106,
+        104,
+        105
+      ]
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex127.json",
+      "optimal_swaps": 7,
+      "solution": "solution_heavy_hex.qasm",
+      "initial_layout": [
+        10,
+        13,
+        12,
+        30,
+        17,
+        29,
+        31,
+        35,
+        28,
+        26,
+        27,
+        16,
+        25,
+        11
+      ],
+      "final_layout": [
+        10,
+        13,
+        11,
+        17,
+        12,
+        30,
+        31,
+        35,
+        29,
+        27,
+        28,
+        16,
+        25,
+        26
+      ]
+    }
+  }
+}

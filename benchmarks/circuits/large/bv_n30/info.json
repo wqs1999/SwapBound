@@ -1,0 +1,14 @@
+{
+  "name": "bv_n30",
+  "num_qubits": 30,
+  "cx_gates": 18,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}

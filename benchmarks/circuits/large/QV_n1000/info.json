@@ -1,0 +1,14 @@
+{
+  "name": "QV_n1000",
+  "num_qubits": 1000,
+  "cx_gates": 1500000,
+  "qasm": "circuit.qasm.gz",
+  "topologies": {
+    "grid": {
+      "topology": "grid_31x33.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d21.json"
+    }
+  }
+}

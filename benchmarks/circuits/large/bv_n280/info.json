@@ -1,0 +1,14 @@
+{
+  "name": "bv_n280",
+  "num_qubits": 280,
+  "cx_gates": 152,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_16x18.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d11.json"
+    }
+  }
+}

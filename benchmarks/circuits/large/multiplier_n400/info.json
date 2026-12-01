@@ -1,0 +1,14 @@
+{
+  "name": "multiplier_n400",
+  "num_qubits": 400,
+  "cx_gates": 216000,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_20x20.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d13.json"
+    }
+  }
+}

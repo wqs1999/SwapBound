@@ -1,0 +1,14 @@
+{
+  "name": "square_root_n60",
+  "num_qubits": 60,
+  "cx_gates": 415123,
+  "qasm": "circuit.qasm",
+  "topologies": {
+    "grid": {
+      "topology": "grid_13x14.json"
+    },
+    "heavy_hex": {
+      "topology": "heavy_hex_d9.json"
+    }
+  }
+}
